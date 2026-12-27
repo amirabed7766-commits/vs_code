@@ -1,5 +1,4 @@
 #include <iostream>
-#include <iomanip>
 using namespace std;
 
 int main() {
@@ -10,6 +9,6 @@ int main() {
     S = S % 3600;
     M = S / 60;
     S = S % 60;
-    cout << H":" << M":" << S
+    cout << H":" << M":"<<S
     return 0;
 }
